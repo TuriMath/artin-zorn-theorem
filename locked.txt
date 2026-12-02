@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+2acb6698bed38a510454ea947cbef575d7b613486d6e0e8f5ddc5a04145486ce  Theorems/ArtinZorn/A.lean
+4906c0319de982832eb7fdbf405d5b0aab0946cf32432bc61d8c21a5d1ed2552  Theorems/ArtinZorn/B.lean
+7b65d40c3b5fc9a3a1976fb321e89400b26ccdec0946e13c69111267225e3058  Theorems/ArtinZorn/Equiv.lean
