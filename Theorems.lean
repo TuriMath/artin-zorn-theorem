@@ -2,3 +2,10 @@
 import Theorems.ArtinZorn.A
 import Theorems.ArtinZorn.B
 import Theorems.ArtinZorn.Equiv
+import Theorems.ArtinZorn.Lib.Associator
+import Theorems.ArtinZorn.Lib.Defs
+import Theorems.ArtinZorn.Lib.Moufang
+import Theorems.ArtinZorn.Lib.Artin
+import Theorems.ArtinZorn.Lib.PowerAssociative
+import Theorems.ArtinZorn.Lib.Jacobi
+import Theorems.ArtinZorn.Proof
